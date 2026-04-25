@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Projeto AI LLM Chatbot</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main class="container">
+        <section class="card">
+            <header class="header">
+                <div>
+                    <h1>AI LLM Chatbot</h1>
+                    <p>Assistente com IA usando {{ provider }} / {{ model }}</p>
+                </div>
+                <button id="clearBtn" class="secondary">Limpar histórico</button>
+            </header>
+
+            <section id="chatBox" class="chat-box">
+                <div class="message bot">
+                    Olá. Sou seu assistente LLM local. Pergunte algo.
+                </div>
+            </section>
+
+            <form id="chatForm" class="chat-form">
+                <textarea id="messageInput" placeholder="Digite sua pergunta..." rows="3"></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
